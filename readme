@@ -1,0 +1,2 @@
+o count and display vowels, consonants, uppercase, and lowercase 
+characters in a Python string, iterate through each character once and classify it using built-in string methods. This processes the string in \(O(n)\) time complexity.
